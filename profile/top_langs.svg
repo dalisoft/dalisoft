@@ -125,8 +125,8 @@
       <g class="stagger" style="animation-delay: 100ms">
         <path
           data-testid="lang-pie"
-          size="51.12593790558243"
-          d="M 150 100 L 240 100 A 90 90 0 1 1 60.22512306496361 93.6382807906141 Z"
+          size="50.68367144152497"
+          d="M 150 100 L 240 100 A 90 90 0 1 1 60.083023367621934 96.13511794586469 Z"
           fill="#dea584"
         />
       </g>
@@ -134,8 +134,8 @@
       <g class="stagger" style="animation-delay: 200ms">
         <path
           data-testid="lang-pie"
-          size="23.593983610239942"
-          d="M 150 100 L 60.22512306496361 93.6382807906141 A 90 90 0 0 1 148.4162752304331 10.013935435233861 Z"
+          size="23.389883145157015"
+          d="M 150 100 L 60.083023367621934 96.13511794586469 A 90 90 0 0 1 144.76403273885936 10.152436611557107 Z"
           fill="#f1e05a"
         />
       </g>
@@ -143,8 +143,8 @@
       <g class="stagger" style="animation-delay: 300ms">
         <path
           data-testid="lang-pie"
-          size="11.590242462350831"
-          d="M 150 100 L 148.4162752304331 10.013935435233861 A 90 90 0 0 1 208.70861087704378 31.784906297155487 Z"
+          size="12.355033729878532"
+          d="M 150 100 L 144.76403273885936 10.152436611557107 A 90 90 0 0 1 209.21455725236007 32.22363089241965 Z"
           fill="#3178c6"
         />
       </g>
@@ -152,8 +152,8 @@
       <g class="stagger" style="animation-delay: 400ms">
         <path
           data-testid="lang-pie"
-          size="9.411655506284502"
-          d="M 150 100 L 208.70861087704378 31.784906297155487 A 90 90 0 0 1 236.7679815682448 76.09775377558144 Z"
+          size="9.330239697162753"
+          d="M 150 100 L 209.21455725236007 32.22363089241965 A 90 90 0 0 1 236.8233271763208 76.29958105784715 Z"
           fill="#89e051"
         />
       </g>
@@ -161,8 +161,8 @@
       <g class="stagger" style="animation-delay: 500ms">
         <path
           data-testid="lang-pie"
-          size="2.6470361684045107"
-          d="M 150 100 L 236.7679815682448 76.09775377558144 A 90 90 0 0 1 239.52774467408298 90.79223514786527 Z"
+          size="2.6241379023894313"
+          d="M 150 100 L 236.8233271763208 76.29958105784715 A 90 90 0 0 1 239.5358728528104 90.87161172575527 Z"
           fill="#199f4b"
         />
       </g>
@@ -170,8 +170,8 @@
       <g class="stagger" style="animation-delay: 600ms">
         <path
           data-testid="lang-pie"
-          size="1.6311443471377867"
-          d="M 150 100 L 239.52774467408298 90.79223514786527 A 90 90 0 0 1 240 99.99999999999997 Z"
+          size="1.6170340838872972"
+          d="M 150 100 L 239.5358728528104 90.87161172575527 A 90 90 0 0 1 240 99.99999999999997 Z"
           fill="#3572A5"
         />
       </g>
@@ -184,42 +184,42 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#dea584" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Rust 51.13%
+        Rust 50.68%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 23.59%
+        JavaScript 23.39%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 11.59%
+        TypeScript 12.36%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#89e051" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Shell 9.41%
+        Shell 9.33%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#199f4b" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Vim Script 2.65%
+        Vim Script 2.62%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 1.63%
+        Python 1.62%
       </text>
     </g>
   </g></g>
